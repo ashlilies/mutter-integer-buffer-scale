@@ -79,6 +79,8 @@ the shim.
 Requires a systemd-managed GNOME Wayland session with fractional display
 scaling enabled and no competing GNOME Shell LD_PRELOAD override.
 
+Refer to doc/ for app-specific compatibility fixes and documentation.
+
 ### Dependencies
 #### Enterprise Linux
 ```
