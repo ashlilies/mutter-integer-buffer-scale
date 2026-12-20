@@ -81,8 +81,9 @@ scaling enabled and no competing GNOME Shell LD_PRELOAD override.
 
 ### Dependencies
 #### Enterprise Linux
-
+```
 sudo dnf install gcc glibc-devel pkgconf-pkg-config wayland-devel
+```
 
 #### Debian
 ```
