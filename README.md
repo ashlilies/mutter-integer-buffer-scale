@@ -13,7 +13,7 @@ Tested on RHEL 10.3.
    appropriate.
 4. Antialias-downsample the multiplied and integer-scaled viewport to your
    physical monitor's resolution.
-5. Viola, Retina-grade rendering
+5. Voila, Retina-grade rendering
 
 ## Technical Description
 
