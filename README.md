@@ -34,8 +34,8 @@ followed by compositor downsampling improves text clarity while preserving
 fractional display scaling and independent multimonitor support.
 
 For me, I set the following for the respective eDP laptop monitor in my
-`~/.config/monitors.xml. Note that the exact floating point value must
-be used, otherwise Gnome will not accept it.:
+`~/.config/monitors.xml`. Note that the exact floating point value must
+be used, otherwise Gnome will not accept it:
 
 ```
 <monitors version="2">
