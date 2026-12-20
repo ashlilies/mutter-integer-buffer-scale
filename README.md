@@ -87,6 +87,12 @@ Refer to doc/ for app-specific compatibility fixes and documentation.
 sudo dnf install gcc glibc-devel pkgconf-pkg-config wayland-devel
 ```
 
+If you are having problems with traditional X apps (commercial Unix type apps,
+like BRL-CAD):
+```
+sudo dnf install xorg-x11-fonts-Type1 xorg-x11-fonts-100dpi
+```
+
 #### Debian
 ```
 sudo apt install gcc libc6-dev pkg-config libwayland-dev
