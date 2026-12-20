@@ -65,6 +65,15 @@ be used, otherwise Gnome will not accept it.:
 </monitors>
 ```
 
+## GTK 4.20++ note
+
+On GNOME with GTK 4.20 or later, this shim is unnecessary for GTK
+applications when `GDK_WAYLAND_DISABLE=wp_fractional_scale_manager_v1`
+is set in /etc/environment or an equivalent session environment
+configuration. EL10.3 ships GTK 4.16.7 and therefore lacks this workaround.
+Non-GTK Wayland applications still require separate configuration or
+the shim.
+
 ## Installation
 
 Requires a systemd-managed GNOME Wayland session with fractional display
